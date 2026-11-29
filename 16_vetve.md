@@ -18,6 +18,9 @@ Typické důvody pro vytvoření větve:
 - Oprava chyby
 - Experimentování s nápady
 
+Stručně: **Větev je bezpečné místo, kde připravuji změny před jejich začleněním do hlavní verze projektu**.
+
+
 **Příklad:** Řekněme, že máte webový projekt většího rozsahu a potřebujete na něm aktualizovat obsah i vzhled. Jak by to fungovalo bez Gitu a s Gitem:
 
 Bez Gitu:
@@ -32,7 +35,6 @@ Bez Gitu:
 - Zkopírujete kód nebo přejmenujete soubory, aby aktualizovaný kód byl v živé verzi.
 - Po dvou týdnech si uvědomíte, že nesouvisející chyba nebyla opravena v nové verzi, protože jste soubory zkopírovali před opravou.
 
-
 S Gitem:
 
 - U nové větve nazvané `novy-vzhled` upravujte kód přímo, aniž byste ovlivnili hlavní větev.
@@ -41,9 +43,6 @@ S Gitem:
 - Opravíte nesouvisející chybu a sloučíte větev s malou opravou chyby s hlavní větví.
 - Vrátíte se do větve pro nový design a dokončíte tam práci.
 - Sloučíte větev nového designu s hlavní (v commitu upozorníte na malou opravu chyby, kterou jste přehlédli).
-
-
-**Větve vám umožní pracovat na různých částech projektu, aniž byste ovlivnili hlavní větev.**
 
 
 Výpis větví:
