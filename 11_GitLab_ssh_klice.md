@@ -53,12 +53,14 @@ type ~/.ssh/id_ed25519.pub
 
 ## Krok 3: Přidání klíče do GitLabu
 
-1. GitLab: **Profile** → **Preferences** → **SSH Keys**
-2. Vložit obsah souboru `id_ed25519.pub`
-3. Do pole **Title** je dobré zapsat název počítače/učebny
-4. Kliknout na **Add Key**
+1. GitLab: Obrázek avataru (je vpravo nahoře) → **Preferences** → **SSH Keys** (v levém menu) nebo tento přímý odkaz [https://gitlab.panska.cz/-/user_settings/ssh_keys](https://gitlab.panska.cz/-/user_settings/ssh_keys)
+2. Tlačítko **Add new key**
+3. Vložit obsah souboru `id_ed25519.pub`
+4. Do pole **Title** je dobré zapsat název počítače/učebny
+5. Kliknout na **Add Key** pro uložení.
 
-## Krok 4: Test spojení
+
+## Krok 4: Test spojení
 
 ```bash
 ssh -T git@gitlab.panska.cz
