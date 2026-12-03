@@ -115,9 +115,20 @@ Příkaz `git merge` vždy skončí **jedním** z těchto tří stavů:
 
 2. **True merge** - Změny byly provedeny jak v hlavní, tak vedlejší větvi. Sloučení je spojí - zahrne změny z obou větví.
 
-3. **Aborted merge** - Změny byly provedeny jak v hlavní, tak vedlejší větvi. Sloučení ovšem selže, neboť minimálně jedna změna se týká **stejného řádku kódu souboru jak v hlavní, tak vedlejší větvi**. Git nemůže rozhodnout, kterou z těch změn má zachovat a kterou zahodit. Tím vznikne tzv. "konflikt" **Konflikt není chyba**. Git pouze potřebuje, aby uživatel rozhodl, která verze obsahu má být zachována.
+3. **Aborted merge** - Změny byly provedeny jak v hlavní, tak vedlejší větvi. Sloučení ovšem selže, neboť minimálně jedna změna se týká **stejného řádku kódu souboru jak v hlavní, tak vedlejší větvi**. Git nemůže rozhodnout, kterou z těch změn má zachovat a kterou zahodit. Tím vznikne tzv. "konflikt" **Konflikt není chyba**. Git pouze potřebuje, aby uživatel rozhodl, která verze obsahu má být zachována. Co s tím je v další kapitole.
 
+## Rychlý tahák
 
-
-
-Co s tím je v další kapitole.
+| Příkaz | Co dělá |
+|----------|----------|
+| `git log --graph --oneline --all` | Zobrazí historii všech větví jako jednoduchý graf. Je ideální pro sledování vzniku, větvení a slučování větví. |
+| `git config --global alias.ll "log --oneline --all --graph"` | Vytvoří vlastní zkratku `git ll`, která vypíše zkrácenou historii ve formě grafu. Nastavení platí pro všechny vaše repozitáře. |
+| `git branch` | Vypíše všechny lokální větve. Aktuální větev je označena hvězdičkou (`*`). |
+| `git branch -d nazev-vetve` | Smaže lokální větev, pokud již byla sloučena do jiné větve. |
+| `git branch -m novy-nazev` | Přejmenuje aktuální větev na nový název. |
+| `git branch -m stary-nazev novy-nazev` | Přejmenuje zadanou větev bez nutnosti se do ní přepínat. |
+| `git switch -c nazev-vetve` | Vytvoří novou větev a ihned se do ní přepne. |
+| `git switch nazev-vetve` | Přepne se do existující větve. |
+| `git merge --no-ff nazev-vetve` | Sloučí zadanou větev do aktuální větve a vždy vytvoří merge commit. Díky tomu zůstane v historii viditelné, že byla použita samostatná větev. |
+| `git merge --no-ff feature-login -m "Sloučení větve feature-login"` | Sloučí větev `feature-login` a vytvoří merge commit s vlastním komentářem. |
+| `git push -u origin nazev-vetve` | Nahraje větev na vzdálený repozitář a nastaví propojení mezi lokální a vzdálenou větví. Další push pak lze provádět pouze příkazem `git push`. |
